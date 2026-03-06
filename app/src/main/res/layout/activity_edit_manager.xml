@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvEditTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chỉnh Sửa: Username"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đổi mật khẩu mới (Bỏ trống nếu giữ nguyên):"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtEditPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mật khẩu mới (New Password)"
+        android:inputType="textPassword"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đổi Cơ Sở:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgEditWarehouse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp">
+
+        <RadioButton
+            android:id="@+id/rbEditSuVanHanh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cơ sở Sư Vạn Hạnh"/>
+
+        <RadioButton
+            android:id="@+id/rbEditHoocmon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cơ sở Hoocmon"/>
+
+        <RadioButton
+            android:id="@+id/rbEditGoVap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cơ sở Gò Vấp"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSaveChanges"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LƯU THAY ĐỔI"
+        android:backgroundTint="#2196F3"
+        android:layout_marginBottom="32dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trạng thái hoạt động:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnToggleStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VÔ HIỆU HÓA TÀI KHOẢN (DEACTIVATE)"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
